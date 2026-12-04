@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Gesture Recognition and Biometrics ElectroMyogram (GRABMyo)",
+  "description": "A BIDS conversion of the GRABMyo dataset, containing multi-day surface electromyography (EMG) recordings from 43 healthy participants performing 16 hand and wrist gestures plus rest. Data were collected across three sessions (Days 1, 8 and 29) from forearm and wrist electrodes. The dataset supports research on hand gesture recognition and EMG-based biometrics.",
+  "methods_description": "Surface EMG was recorded with an OT Bioelettronica EMG-USB2+ amplifier at 2048 Hz from 16 forearm and 12 wrist monopolar channels. Each session included 7 trials of 5 s for each of 16 gestures and rest. The data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ashirbad Pradhan": {},
     "Jiayuan He": {},
@@ -16,49 +21,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.13026/89dm-f662",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1038/s41597-022-01836-y",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001106",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001106",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Gesture Recognition and Biometrics ElectroMyogram (GRABMyo)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "resource_type_specific": "EMG Dataset",
-  "sizes": [
-    "12.30 GB (131 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "A BIDS conversion of the GRABMyo dataset, containing multi-day surface electromyography recordings from 43 healthy participants across three sessions (Days 1, 8 and 29). Each session includes 16 hand and wrist gestures plus rest, recorded from forearm and wrist electrodes. The dataset supports research on hand gesture recognition and EMG-based biometrics.",
-  "methods_description": "Surface EMG was recorded at 2048 Hz with an OT Bioelettronica EMG-USB2+ amplifier from 16 forearm and 12 wrist monopolar channels. Each gesture was recorded in 7 trials of 5 s each. The data were converted to BIDS with MNE-BIDS without altering signal values.",
   "keywords": [
     {
       "term": "Electromyography",
@@ -81,5 +43,43 @@
       "term": "multi-day recording"
     }
   ],
-  "source_hash": "7a58e54f5d2f47714388f39509330999b227ce63eb4db277d769d65df26422e9"
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/89dm-f662",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01836-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001106",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001106",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "12.30 GB (131 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "dba4dcb32fcdb6c1871b5a8f75314ef637dbc53af7b35c254ab218a9e9e9272f"
 }
