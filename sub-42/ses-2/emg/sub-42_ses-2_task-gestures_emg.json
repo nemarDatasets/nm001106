@@ -1,0 +1,33 @@
+{
+  "TaskName": "gestures",
+  "Manufacturer": "OT Bioelettronica",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 594.99951171875,
+  "RecordingType": "discontinuous",
+  "EMGReference": "Common reference electrode",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Two 8-contact monopolar electrode rings around the forearm (F1-F16) and two 6-contact rings around the wrist (W1-W12).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 28,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 10,
+      "LowpassCutoff": 500,
+      "Type": "Butterworth",
+      "Order": 4
+    }
+  },
+  "ManufacturersModelName": "EMG-USB2+",
+  "Gain": 500,
+  "ElectrodeManufacturer": "Ambu",
+  "ElectrodeType": "Ambu AM-N00S/E surface electrode",
+  "TaskDescription": "16 hand and wrist gestures plus rest, 7 trials of 5 s each concatenated per session.",
+  "InstitutionName": "University of Waterloo"
+}

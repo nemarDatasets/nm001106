@@ -1,0 +1,25 @@
+{
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "forearm_length_cm": {
+    "Description": "Forearm length from olecranon to ulnar styloid",
+    "Units": "cm"
+  },
+  "upper_ring_circumference_cm": {
+    "Description": "Forearm circumference at upper electrode ring",
+    "Units": "cm"
+  },
+  "wrist_circumference_cm": {
+    "Description": "Wrist circumference",
+    "Units": "cm"
+  }
+}

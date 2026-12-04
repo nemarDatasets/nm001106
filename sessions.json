@@ -1,0 +1,5 @@
+{
+  "acq_day": {
+    "Description": "Nominal recording day across the three multi-day sessions (Day 1, Day 8, Day 29)."
+  }
+}

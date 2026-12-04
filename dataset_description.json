@@ -1,0 +1,33 @@
+{
+  "Name": "Gesture Recognition and Biometrics ElectroMyogram (GRABMyo)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Ashirbad Pradhan",
+    "Jiayuan He",
+    "Ning Jiang"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "The experiments were conducted following the Declaration of Helsinki and the research protocol was approved by the Office of Research Ethics of the University of Waterloo (ORE# 31346)."
+  ],
+  "ReferencesAndLinks": [
+    "https://physionet.org/content/grabmyo/1.1.0/",
+    "https://doi.org/10.1038/s41597-022-01836-y"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://physionet.org/content/grabmyo/1.1.0/",
+      "DOI": "10.13026/89dm-f662"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
