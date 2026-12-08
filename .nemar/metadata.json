@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Gesture Recognition and Biometrics ElectroMyogram (GRABMyo)",
-  "description": "A BIDS conversion of the GRABMyo dataset, containing multi-day surface electromyography (EMG) recordings from 43 healthy participants performing 16 hand and wrist gestures plus rest. Data were collected across three sessions (Days 1, 8 and 29) from forearm and wrist electrodes. The dataset supports research on hand gesture recognition and EMG-based biometrics.",
-  "methods_description": "Surface EMG was recorded with an OT Bioelettronica EMG-USB2+ amplifier at 2048 Hz from 16 forearm and 12 wrist monopolar channels. Each session included 7 trials of 5 s for each of 16 gestures and rest. The data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "A BIDS conversion of the GRABMyo dataset, containing multi-day surface electromyography (EMG) recordings from 43 healthy participants performing 16 hand and wrist gestures plus rest. Data were collected across three sessions (Days 1, 8, and 29) from forearm and wrist electrodes to support hand gesture recognition and biometric research. The conversion is signal-identical to the original PhysioNet release.",
+  "methods_description": "Each session included 7 trials of 5 s per gesture. Signals were recorded at 2048 Hz with an OT Bioelettronica EMG-USB2+ amplifier from 16 forearm and 12 wrist monopolar channels. Four unused amplifier channels were excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
