@@ -6,6 +6,23 @@
   "methods_description": "Each session included 7 trials of 5 s per gesture. Signals were recorded at 2048 Hz with an OT Bioelettronica EMG-USB2+ amplifier from 16 forearm and 12 wrist monopolar channels. Four unused amplifier channels were excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "12.3 GB (131 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "dba4dcb32fcdb6c1871b5a8f75314ef637dbc53af7b35c254ab218a9e9e9272f",
   "authors": {
     "Ashirbad Pradhan": {},
     "Jiayuan He": {},
@@ -64,22 +81,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EMG Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "sizes": [
-    "12.30 GB (131 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "dba4dcb32fcdb6c1871b5a8f75314ef637dbc53af7b35c254ab218a9e9e9272f"
+  ]
 }
